@@ -1,0 +1,25 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.bun
+bun.lockb
+coverage
+.vscode
+.idea
+CLAUDE.md
+.claude
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local SQLite DB + WAL/SHM
+*.db
+*.db-shm
+*.db-wal
